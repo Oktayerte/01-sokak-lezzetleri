@@ -4,14 +4,14 @@
 
 /* Root Variables */
 :root {
-    --primary-color: #d82b2b;
-    --secondary-color: #f08a24;
-    --accent-gold: #c9962f;
-    --gold-light: #f5d060;
-    --bg-main: #ffffff;   /* Tüm site ile uyumlu beyaz arka plan */
-    --bg-light: #f7f9fc;  /* İçerik kartları için açık arka plan */
-    --text-dark: #1e1e1e; /* Koyu metin */
-    --text-muted: #666666;
+    --primary-color: #f0a500;
+    --secondary-color: #ffc107;
+    --accent-gold: #f5d060;
+    --gold-light: #ffeb99;
+    --bg-main: #0B192C;   /* Tüm site ile uyumlu lacivert arka plan */
+    --bg-light: #1A2B4C;  /* İçerik kartları için açık lacivert arka plan */
+    --text-dark: #f8f9fa; /* Koyu arka planda açık metin */
+    --text-muted: #a0aec0;
     --transition: all 0.3s ease;
     --font-main: 'Poppins', sans-serif;
 }
@@ -23,7 +23,7 @@
     position: fixed;
     inset: 0;
     z-index: 99999;
-    background: linear-gradient(135deg, #1a0900 0%, #2d1200 40%, #1e0b00 70%, #120600 100%);
+    background: linear-gradient(135deg, #050a15 0%, #0B192C 40%, #0a1424 70%, #030710 100%);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -259,7 +259,7 @@ ul { list-style: none; }
 
 .section-padding { 
     padding: 100px 0; 
-    border-bottom: 2px solid #e6e6e6;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
 }
 
 .section-title {
@@ -272,7 +272,7 @@ ul { list-style: none; }
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: var(--text-dark);
+    color: var(--primary-color);
 }
 
 .section-title .underline {
@@ -308,12 +308,12 @@ ul { list-style: none; }
 
 .btn-primary {
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    color: #fff;
-    box-shadow: 0 6px 20px rgba(216,43,43,0.35);
+    color: #0B192C;
+    box-shadow: 0 6px 20px rgba(240, 165, 0, 0.35);
 }
 .btn-primary:hover {
     transform: translateY(-4px) scale(1.02);
-    box-shadow: 0 12px 30px rgba(216,43,43,0.5);
+    box-shadow: 0 12px 30px rgba(240, 165, 0, 0.5);
 }
 
 .btn-instagram {
@@ -349,7 +349,7 @@ ul { list-style: none; }
 
 /* Scroll sonrası: hafif koyu/yarı saydam (beyaz değil) */
 .navbar.scrolled {
-    background: rgba(20, 10, 5, 0.96);
+    background: rgba(11, 25, 44, 0.96);
     padding: 12px 0;
     box-shadow: 0 4px 24px rgba(0,0,0,0.35);
     backdrop-filter: blur(12px);
@@ -372,7 +372,7 @@ ul { list-style: none; }
 }
 
 .nav-logo img {
-    height: 52px;
+    height: 85px;
     width: auto;
     display: block;
     object-fit: contain;
@@ -382,7 +382,7 @@ ul { list-style: none; }
 }
 
 .navbar.scrolled .nav-logo img {
-    height: 44px;
+    height: 65px;
     /* Scroll sonrası koyu navbar → logo hâlâ görünür, shadow hafif */
     filter: drop-shadow(0 1px 4px rgba(0,0,0,0.4));
 }
@@ -468,9 +468,9 @@ ul { list-style: none; }
 
 /* Hero logo büyütüldü */
 .hero-logo {
-    max-width: 360px;
+    max-width: 280px;
     width: 80%;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     filter: drop-shadow(0 6px 20px rgba(0,0,0,0.7));
     animation: floating 3.5s ease-in-out infinite;
 }
@@ -482,12 +482,22 @@ ul { list-style: none; }
 }
 
 .hero h1 {
-    font-size: 3.5rem;
+    font-size: 3rem;
     font-weight: 800;
-    margin-bottom: 36px;
+    margin-bottom: 10px;
     text-shadow: 0 4px 18px rgba(0,0,0,0.85);
-    color: #fff;
+    color: var(--primary-color);
     line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #fff;
+    margin-bottom: 24px;
+    letter-spacing: 4px;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.8);
+    text-transform: uppercase;
 }
 
 
@@ -564,7 +574,7 @@ ul { list-style: none; }
 }
 
 .menu .section-title h2 {
-    color: var(--text-dark);
+    color: var(--primary-color);
     letter-spacing: 4px;
 }
 
@@ -585,9 +595,9 @@ ul { list-style: none; }
 }
 
 .filter-btn {
-    background: #fff;
-    color: var(--text-dark);
-    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: rgba(255,255,255,0.05);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
     padding: 12px 30px;
     border-radius: 50px;
     cursor: pointer;
@@ -607,8 +617,8 @@ ul { list-style: none; }
     background-size: 200% 200%;
     animation: btnGradientShift 3s ease infinite;
     border-color: transparent;
-    color: #fff;
-    box-shadow: 0 8px 25px rgba(216, 43, 43, 0.4), 0 0 15px rgba(201, 150, 47, 0.4);
+    color: #0B192C;
+    box-shadow: 0 8px 25px rgba(240, 165, 0, 0.4), 0 0 15px rgba(245, 208, 96, 0.4);
 }
 
 .filter-btn:hover {
@@ -751,7 +761,7 @@ ul { list-style: none; }
     100% { background-position: 0% 0%; }
 }
 
-.gallery .section-title h2 { color: var(--text-dark); }
+.gallery .section-title h2 { color: var(--primary-color); }
 .gallery .section-title .underline {
     background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
 }
@@ -921,7 +931,7 @@ ul { list-style: none; }
     100% { background-position: 0% 50%; }
 }
 
-.contact .section-title h2  { color: var(--text-dark); }
+.contact .section-title h2  { color: var(--primary-color); }
 .contact .section-title .underline {
     background: linear-gradient(90deg, var(--accent-gold), var(--gold-light));
 }
@@ -940,8 +950,8 @@ ul { list-style: none; }
     display: flex;
     flex-direction: column;
     gap: 34px;
-    background: #fff;
-    border-right: 1px solid rgba(0,0,0,0.1);
+    background: var(--bg-light);
+    border-right: 1px solid rgba(255,255,255,0.05);
     position: relative;
     overflow: hidden;
 }
@@ -1047,9 +1057,9 @@ ul { list-style: none; }
     align-items: center;
     justify-content: center;
     font-size: 1.15rem;
-    background: #f0f0f0;
-    border: 1px solid #ddd;
-    color: var(--text-dark);
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #fff;
     transition: var(--transition);
 }
 .contact-social a:hover {
@@ -1075,7 +1085,7 @@ ul { list-style: none; }
    FOOTER
    ============================================================ */
 .footer {
-    background: rgba(20, 10, 5, 1);
+    background: #050b14;
     padding: 60px 0 40px;
     text-align: center;
     position: relative;
@@ -1147,6 +1157,7 @@ ul { list-style: none; }
     .contact-wrapper { grid-template-columns: 1fr; }
     .contact-map iframe { min-height: 360px; }
     .hero h1 { font-size: 2.8rem; }
+    .hero-subtitle { font-size: 1.3rem; }
 }
 
 @media (max-width: 768px) {
@@ -1170,6 +1181,7 @@ ul { list-style: none; }
     .nav-links li a { font-size: 1.15rem; color: rgba(255,255,255,0.9); }
 
     .hero h1 { font-size: 2rem; }
+    .hero-subtitle { font-size: 1rem; letter-spacing: 2px; }
     .hero-logo { max-width: 280px; }
 
     .section-title h2 { font-size: 2.1rem; }
